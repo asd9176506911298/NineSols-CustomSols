@@ -14,7 +14,7 @@
 - Menu Logo
 - YingZhao
 - Other If you know SpriteName Put into any folder
-- Dialogue Atlas
+- Dialogue Portrait
 - Jade
 - Eigong
 
