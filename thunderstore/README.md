@@ -61,11 +61,9 @@
 - and name 1 2 3 4 5....
 - ![](https://github.com/asd9176506911298/NineSols-CustomSols/blob/main/Source/img/AllUse.png?raw=true)
 
-# Dialogue Atlas
-- Atlas Folder
-- Toast Dialogue will toast Portrait_{name}
-- Portrait_Yee
-- ![](https://github.com/asd9176506911298/NineSols-CustomSols/blob/main/Source/img/Dialogue.png?raw=true)
+# Dialogue Portrait
+- Ctrl + Shift + P Dump Portrait Dump to BepinEx/config/CustomSols/_PortraitDump
+- Example https://drive.google.com/file/d/1jbNtl4fmv3gUt2HJ0pU3i8CXrSTm5c_e
 
 # SkinConfig.json Color
 if you don't want change color use "NormalHpColor": "#"  
