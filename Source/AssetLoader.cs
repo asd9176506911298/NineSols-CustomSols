@@ -178,7 +178,7 @@ public class AssetLoader {
         } else {
             cacheAtlasTextures.Clear();
         }
-
+        PortraitSkin.Load(assetFolder);
         LoadConfigs();
     }
 

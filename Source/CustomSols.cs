@@ -107,6 +107,7 @@ public class CustomSols : BaseUnityPlugin {
         isAssetsLoaded = false;
 
         _spriteMappingCache.Clear();
+        PortraitSkin.Reset();
         _cachedUCSuccess = null;
         _cachedUCCharging = null;
         _cachedTalismanBalls.Clear();
@@ -189,6 +190,7 @@ public class CustomSols : BaseUnityPlugin {
 
         //Some same sprite name need execute first
         RendererReplace();
+        PortraitSkin.Apply();
 
         PlayerSprite();
         AirParry();
